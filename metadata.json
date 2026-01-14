@@ -1,0 +1,5 @@
+{
+  "name": "tintuc",
+  "description": "A modern Vietnamese news application with home and article detail screens, featuring a comprehensive UI based on the VN News design language.",
+  "requestFramePermissions": []
+}
